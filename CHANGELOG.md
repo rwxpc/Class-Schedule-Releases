@@ -2,10 +2,6 @@
 
 > 由私有源码仓 `docs/release-notes.md` 同步，请勿直接在本仓编辑。
 
-> 私有源码仓 `rwxpc/Class-Schedule` 内维护；由 `tools/publish_release.py` 同步到
-> 公开发布仓 `rwxpc/Class-Schedule-Releases` 的 `CHANGELOG.md` 与 Release 正文。
-> 每个版本以 `## vX.Y` 开头，该段正文即 GitHub Release 的更新说明。
-
 ## v1.65
 
 **发行体系改为「私有源码仓 + 公开发布仓」双仓结构**，原功能、设置项与提醒链路（v1.62 双保险闹钟）均未改动。
