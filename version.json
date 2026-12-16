@@ -1,13 +1,13 @@
 {
   "app": "极简课表",
   "package": "cn.rwxpc.clschedule",
-  "version": "1.64",
-  "versionCode": 164,
-  "tag": "v1.64",
-  "apk": "clschedule-v1.64-release.apk",
-  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.64/clschedule-v1.64-release.apk",
-  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.64",
+  "version": "1.65",
+  "versionCode": 165,
+  "tag": "v1.65",
+  "apk": "clschedule-v1.65-release.apk",
+  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.65/clschedule-v1.65-release.apk",
+  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.65",
   "apiUrl": "https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest",
   "signature": "CN=TravelAA",
-  "changelog": "- 「关于」改为设置页第 8 个折叠分组，风格与其余菜单统一；检查结果只局部刷新该分组。\n- 修复检查更新显示「网络不可用」：区分「网络不通 / 超时」与「接口返回错误」，并对 GitHub CDN 偶发 404 自动重试一次。"
+  "changelog": "**发行体系改为「私有源码仓 + 公开发布仓」双仓结构**，原功能、设置项与提醒链路（v1.62 双保险闹钟）均未改动。\n\n- 检查更新的接口与下载页面统一指向公开发布仓 `rwxpc/Class-Schedule-Releases`：\n  - 版本信息：`https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest` 的 `tag_name`；\n  - 下载页面：该 Release 的 `html_url`（点「有新版本」经系统浏览器打开，附件为 APK）。\n- 源码仓 `rwxpc/Class-Schedule` 改为私有，不再对外分发 APK 与版本信息；发布仓只放版本信息、更新日志与 APK 附件。\n- 新增 `version.json`（机器可读的最新版本信息）与 `CHANGELOG.md`（完整更新日志），由发布脚本与 Release 同步维护。\n- 自测与 APK 校验新增守护断言：更新地址必须是发布仓、不得回退到已私有的源码仓。\n\n> ⚠️ 过渡说明：v1.64 及更早版本仍向旧源码仓查询更新，源码仓私有后这些版本会显示\n> 「版本信息暂不可访问」。请手动下载安装一次 v1.65，之后即可正常自动检查更新。"
 }
