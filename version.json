@@ -1,0 +1,13 @@
+{
+  "app": "极简课表",
+  "package": "cn.rwxpc.clschedule",
+  "version": "1.64",
+  "versionCode": 164,
+  "tag": "v1.64",
+  "apk": "clschedule-v1.64-release.apk",
+  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.64/clschedule-v1.64-release.apk",
+  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.64",
+  "apiUrl": "https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest",
+  "signature": "CN=TravelAA",
+  "changelog": "- 「关于」改为设置页第 8 个折叠分组，风格与其余菜单统一；检查结果只局部刷新该分组。\n- 修复检查更新显示「网络不可用」：区分「网络不通 / 超时」与「接口返回错误」，并对 GitHub CDN 偶发 404 自动重试一次。"
+}
