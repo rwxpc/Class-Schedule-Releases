@@ -1,13 +1,13 @@
 {
   "app": "极简课表",
   "package": "cn.rwxpc.clschedule",
-  "version": "1.66",
-  "versionCode": 166,
-  "tag": "v1.66",
-  "apk": "clschedule-v1.66-release.apk",
-  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.66/clschedule-v1.66-release.apk",
-  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.66",
+  "version": "1.67",
+  "versionCode": 167,
+  "tag": "v1.67",
+  "apk": "clschedule-v1.67-release.apk",
+  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.67/clschedule-v1.67-release.apk",
+  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.67",
   "apiUrl": "https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest",
   "signature": "CN=TravelAA",
-  "changelog": "**SLO 视觉改版**（Spatial Liquid Optics × 水滴表面张力 × 0.20s 零重影原位缩放 × 去 AI 味），原功能、设置项、文案、DOM 与事件均未改动。\n\n- **空间光学**：纸面条改为左上冷蓝 / 右下暖绿两团很淡的环境光；卡片改用「1px 接触影 + 6px 近影 + 22px 远影」三层阴影（带青蓝而非纯黑）；顶栏与表头去底色。\n- **水滴表面张力**：今日主卡 28px 圆角 + 顶部水膜高光 + 右下折射亮边；课程卡 22px、设置分组 24px、抽屉顶 30px；分段控件改为凹槽里的白色水珠滑块；开关滑块带高光；底部导航变成悬浮胶囊条。\n- **0.20s 零重影原位缩放**：按压 / 选中只动 `transform: scale(.972)` + `opacity .92`，`.2s cubic-bezier(.2,.8,.2,1)`，抬起同曲线回弹；不位移、无位移动画、无残影；系统「减少动态效果」时全部关闭。\n- **去 AI 味**：删掉顶栏蓝绿渐变条、分组前彩色竖条、装饰圆；颜色只用两种语义（课色只出现在进行中圈 / 倒计时 / 标签）。\n- **覆盖**：今日、课表、设置、课程详情、编辑课程、临时调课、确认弹窗、Toast；浅色 / 深色；320 / 360 窄屏。\n- **兼容守护**：课表卡片副信息（科目 · 教室）保持 v1.57 原样；320 极窄屏卡片内边距维持 3px，首行仍放得下「四(1)班」5 个字符。"
+  "changelog": "**底部导航改版**：图标与文本并排（同一行），整条导航收矮到合适高度。\n\n- 图标与对应文字改为**同一行并排**（`flex-direction: row` + `align-items: center`，间距 5px），图标 21px → 17px，文字行高收紧为 1。\n- 整条导航总高由约 58px 降到 **50px**（按钮高度 29px）：上下内边距 6px / 9px、按钮内边距 6px。\n- 选中态胶囊随按钮形状自然变矮，仍保留 0.20s 原位缩放按压反馈。"
 }
