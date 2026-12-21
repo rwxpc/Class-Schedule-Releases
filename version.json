@@ -1,13 +1,13 @@
 {
   "app": "极简课表",
   "package": "cn.rwxpc.clschedule",
-  "version": "1.67",
-  "versionCode": 167,
-  "tag": "v1.67",
-  "apk": "clschedule-v1.67-release.apk",
-  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.67/clschedule-v1.67-release.apk",
-  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.67",
+  "version": "1.68",
+  "versionCode": 168,
+  "tag": "v1.68",
+  "apk": "clschedule-v1.68-release.apk",
+  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.68/clschedule-v1.68-release.apk",
+  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.68",
   "apiUrl": "https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest",
   "signature": "CN=TravelAA",
-  "changelog": "**底部导航改版**：图标与文本并排（同一行），整条导航收矮到合适高度。\n\n- 图标与对应文字改为**同一行并排**（`flex-direction: row` + `align-items: center`，间距 5px），图标 21px → 17px，文字行高收紧为 1。\n- 整条导航总高由约 58px 降到 **50px**（按钮高度 29px）：上下内边距 6px / 9px、按钮内边距 6px。\n- 选中态胶囊随按钮形状自然变矮，仍保留 0.20s 原位缩放按压反馈。"
+  "changelog": "**底部导航：54px 总高 + 选中/点击上浮 2px + 晨光三色浅彩底**。原功能、设置项、文案、DOM 与事件均未改动。\n\n- 整条导航总高 50px → **54px**（按钮 padding 6px → 8px，按钮高 29px → 33px），悬浮胶囊底板同步收紧。\n- 选中态与点击态按钮**上浮 2px**（`transform: translateY(-2px)`），沿用 0.20s 零重影缓动，松手原位落回。\n- 三个按钮上浮时各显示一种浅彩渐变底 + 深色前景 + 水滴描边（对比度均 ≥ 4.5:1）：今日=暖阳橙 `#FFF2E2→#FFE6C7` / `#B35E14`；课表=晴空蓝 `#EAF2FF→#D8E8FF` / `#1B5FCB`；设置=薄荷绿 `#E8F6F0→#D5F0E3` / `#127A55`。\n- 深色模式三色另配暗调底 + 提亮前景，保证对比度。\n- 样式追加在 `www/css/app.css` 末尾「v1.68 导航」区块；HTML/JS 零改动。"
 }
