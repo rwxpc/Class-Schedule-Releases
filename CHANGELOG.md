@@ -2,6 +2,16 @@
 
 > 由私有源码仓 `docs/release-notes.md` 同步，请勿直接在本仓编辑。
 
+## v1.69
+
+**文本显示区域保底 8 个中文 / 16 个英文字符（无截断无省略号）+ 导航 56px**。原功能、设置项、文案、DOM 与事件均未改动，课表卡片副信息保持原样。
+
+- **顶栏学期名**（`.bar-title h1`）：去掉 `nowrap + ellipsis`，改为允许换行、`text-overflow: clip`、`overflow-wrap: anywhere`，显示区保底 `min-width: 8em`；`.bar-row` 允许换行、周次徽标 `flex: none` 让位。系统字号放大或长学期名时完整显示，不再出现「2027学年第一...」。
+- **今日页「周三」**（`.today-hero .h-dow`）：字号 26px → **24px**（≤359 屏 23px → 21px），显示区 `min-width: 8em`。
+- **今日列表「四（6）」**（`.tl-body .t1`）：字号 15.5px → **13.5px**（≤359 屏 15px → 13px），显示区 `min-width: min(8em, 100%)`，允许安全换行。
+- **底部导航总高 54px → 56px**：按钮 `padding: 10px 0; height: 35px; box-sizing: border-box`；v1.68 的选中/点击上浮 2px 与晨光三色浅彩底、v1.67 的 17px 图标全部保留。
+- 样式追加在 `www/css/app.css` 末尾「v1.69」区块；HTML/JS 零改动。
+
 ## v1.68
 
 **底部导航：54px 总高 + 选中/点击上浮 2px + 晨光三色浅彩底**。原功能、设置项、文案、DOM 与事件均未改动。
