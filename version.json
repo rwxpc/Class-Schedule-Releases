@@ -1,13 +1,13 @@
 {
   "app": "极简课表",
   "package": "cn.rwxpc.clschedule",
-  "version": "1.69",
-  "versionCode": 169,
-  "tag": "v1.69",
-  "apk": "clschedule-v1.69-release.apk",
-  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.69/clschedule-v1.69-release.apk",
-  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.69",
+  "version": "1.70",
+  "versionCode": 170,
+  "tag": "v1.70",
+  "apk": "clschedule-v1.70-release.apk",
+  "downloadUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/download/v1.70/clschedule-v1.70-release.apk",
+  "releaseUrl": "https://github.com/rwxpc/Class-Schedule-Releases/releases/tag/v1.70",
   "apiUrl": "https://api.github.com/repos/rwxpc/Class-Schedule-Releases/releases/latest",
   "signature": "CN=TravelAA",
-  "changelog": "**文本显示区域保底 8 个中文 / 16 个英文字符（无截断无省略号）+ 导航 56px**。原功能、设置项、文案、DOM 与事件均未改动，课表卡片副信息保持原样。\n\n- **顶栏学期名**（`.bar-title h1`）：去掉 `nowrap + ellipsis`，改为允许换行、`text-overflow: clip`、`overflow-wrap: anywhere`，显示区保底 `min-width: 8em`；`.bar-row` 允许换行、周次徽标 `flex: none` 让位。系统字号放大或长学期名时完整显示，不再出现「2027学年第一...」。\n- **今日页「周三」**（`.today-hero .h-dow`）：字号 26px → **24px**（≤359 屏 23px → 21px），显示区 `min-width: 8em`。\n- **今日列表「四（6）」**（`.tl-body .t1`）：字号 15.5px → **13.5px**（≤359 屏 15px → 13px），显示区 `min-width: min(8em, 100%)`，允许安全换行。\n- **底部导航总高 54px → 56px**：按钮 `padding: 10px 0; height: 35px; box-sizing: border-box`；v1.68 的选中/点击上浮 2px 与晨光三色浅彩底、v1.67 的 17px 图标全部保留。\n- 样式追加在 `www/css/app.css` 末尾「v1.69」区块；HTML/JS 零改动。"
+  "changelog": "**顶栏学期名字号调小 + 周次徽标任意分辨率不换行**。原功能、设置项、文案、DOM 与事件均未改动，课表卡片副信息保持原样。\n\n- **顶栏学期名**（`.bar-title h1`）：字号 22px → `clamp(16px, 4.9vw, 19px)`，常规屏 19px、窄屏随视口自适应收小到 16px，避免大字顶栏在窄屏上压过页面内容。\n- **周次徽标**（`.week-chip`，「第 17 周」）：新增 `white-space: nowrap; flex: none; word-break: keep-all`，强行单行显示、不被压缩，任意分辨率下都不再折成两行。\n- 样式追加在 `www/css/app.css` 末尾「v1.70」区块；HTML/JS 零改动。"
 }
